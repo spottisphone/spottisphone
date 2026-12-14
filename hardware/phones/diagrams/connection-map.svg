@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="990" height="860" viewBox="0 0 990 860" font-family="Helvetica, Arial, sans-serif">
+<title>Connection map: a telephone's parts to the board's connectors</title>
+<rect x="0" y="0" width="990" height="860" fill="#ffffff"/>
+<text x="20" y="34" font-size="20" font-weight="bold" text-anchor="start" fill="#222222">Connection map: a telephone's parts to the board's connectors</text>
+<text x="20" y="56" font-size="13" font-weight="normal" text-anchor="start" fill="#666666">Phone parts on the left, the board (rev B) on the right. Dashed lines are optional.</text>
+<rect x="570" y="70" width="400" height="705" rx="10" stroke="#1f5fa8" stroke-width="2" fill="#e8f0fb"/>
+<text x="586" y="93" font-size="15" font-weight="bold" text-anchor="start" fill="#1f5fa8">Board (rev B)</text>
+<rect x="590" y="110" width="210" height="70" rx="4" stroke="#1f5fa8" stroke-width="1.5" fill="#ffffff"/>
+<text x="600" y="127" font-size="14" font-weight="bold" text-anchor="start" fill="#1f5fa8">J1  Power</text>
+<text x="602" y="149" font-size="12" font-weight="bold" text-anchor="start" fill="#666666">1</text>
+<text x="620" y="149" font-size="13" font-weight="normal" text-anchor="start" fill="#222222">+5 V</text>
+<text x="602" y="169" font-size="12" font-weight="bold" text-anchor="start" fill="#666666">2</text>
+<text x="620" y="169" font-size="13" font-weight="normal" text-anchor="start" fill="#222222">GND</text>
+<text x="812" y="127" font-size="12" font-weight="normal" text-anchor="start" fill="#666666">From the line cord's</text>
+<text x="812" y="142" font-size="12" font-weight="normal" text-anchor="start" fill="#666666">USB-C end</text>
+<rect x="590" y="194" width="210" height="150" rx="4" stroke="#1f5fa8" stroke-width="1.5" fill="#ffffff"/>
+<text x="600" y="211" font-size="14" font-weight="bold" text-anchor="start" fill="#1f5fa8">J6  Inputs</text>
+<text x="602" y="233" font-size="12" font-weight="bold" text-anchor="start" fill="#666666">1</text>
+<text x="620" y="233" font-size="13" font-weight="normal" text-anchor="start" fill="#222222">Hook</text>
+<text x="602" y="253" font-size="12" font-weight="bold" text-anchor="start" fill="#666666">2</text>
+<text x="620" y="253" font-size="13" font-weight="normal" text-anchor="start" fill="#222222">Dial pulse</text>
+<text x="602" y="273" font-size="12" font-weight="bold" text-anchor="start" fill="#666666">3</text>
+<text x="620" y="273" font-size="13" font-weight="normal" text-anchor="start" fill="#222222">Dial off-normal</text>
+<text x="602" y="293" font-size="12" font-weight="bold" text-anchor="start" fill="#666666">4</text>
+<text x="620" y="293" font-size="13" font-weight="normal" text-anchor="start" fill="#222222">Spare button</text>
+<text x="602" y="313" font-size="12" font-weight="bold" text-anchor="start" fill="#666666">5</text>
+<text x="620" y="313" font-size="13" font-weight="normal" text-anchor="start" fill="#222222">GND</text>
+<text x="602" y="333" font-size="12" font-weight="bold" text-anchor="start" fill="#666666">6</text>
+<text x="620" y="333" font-size="13" font-weight="normal" text-anchor="start" fill="#222222">GND</text>
+<text x="812" y="211" font-size="12" font-weight="normal" text-anchor="start" fill="#666666">10 kΩ pull-ups:</text>
+<text x="812" y="226" font-size="12" font-weight="normal" text-anchor="start" fill="#666666">a closed contact</text>
+<text x="812" y="241" font-size="12" font-weight="normal" text-anchor="start" fill="#666666">reads as "on"</text>
+<text x="812" y="256" font-size="12" font-weight="normal" text-anchor="start" fill="#666666"></text>
+<text x="812" y="271" font-size="12" font-weight="normal" text-anchor="start" fill="#666666">Pins 5 and 6: the</text>
+<text x="812" y="286" font-size="12" font-weight="normal" text-anchor="start" fill="#666666">other side of</text>
+<text x="812" y="301" font-size="12" font-weight="normal" text-anchor="start" fill="#666666">each switch</text>
+<rect x="590" y="358" width="210" height="90" rx="4" stroke="#1f5fa8" stroke-width="1.5" fill="#ffffff"/>
+<text x="600" y="375" font-size="14" font-weight="bold" text-anchor="start" fill="#1f5fa8">J3  Bell</text>
+<text x="602" y="397" font-size="12" font-weight="bold" text-anchor="start" fill="#666666">1</text>
+<text x="620" y="397" font-size="13" font-weight="normal" text-anchor="start" fill="#222222">Bell A</text>
+<text x="602" y="417" font-size="12" font-weight="bold" text-anchor="start" fill="#666666">2</text>
+<text x="620" y="417" font-size="13" font-weight="normal" text-anchor="start" fill="#222222">(empty)</text>
+<text x="602" y="437" font-size="12" font-weight="bold" text-anchor="start" fill="#666666">3</text>
+<text x="620" y="437" font-size="13" font-weight="normal" text-anchor="start" fill="#222222">Bell B</text>
+<text x="812" y="375" font-size="12" font-weight="normal" text-anchor="start" fill="#666666">H-bridge, about</text>
+<text x="812" y="390" font-size="12" font-weight="normal" text-anchor="start" fill="#666666">8.8 V while ringing</text>
+<rect x="590" y="462" width="210" height="110" rx="4" stroke="#1f5fa8" stroke-width="1.5" fill="#ffffff"/>
+<text x="600" y="479" font-size="14" font-weight="bold" text-anchor="start" fill="#1f5fa8">J4  Handset</text>
+<text x="602" y="501" font-size="12" font-weight="bold" text-anchor="start" fill="#666666">1</text>
+<text x="620" y="501" font-size="13" font-weight="normal" text-anchor="start" fill="#222222">Mic +</text>
+<text x="602" y="521" font-size="12" font-weight="bold" text-anchor="start" fill="#666666">2</text>
+<text x="620" y="521" font-size="13" font-weight="normal" text-anchor="start" fill="#222222">Mic − (ground)</text>
+<text x="602" y="541" font-size="12" font-weight="bold" text-anchor="start" fill="#666666">3</text>
+<text x="620" y="541" font-size="13" font-weight="normal" text-anchor="start" fill="#222222">Earpiece +</text>
+<text x="602" y="561" font-size="12" font-weight="bold" text-anchor="start" fill="#666666">4</text>
+<text x="620" y="561" font-size="13" font-weight="normal" text-anchor="start" fill="#222222">Earpiece −</text>
+<text x="812" y="479" font-size="12" font-weight="normal" text-anchor="start" fill="#666666">Earpiece is bridge-</text>
+<text x="812" y="494" font-size="12" font-weight="normal" text-anchor="start" fill="#666666">tied: neither of its</text>
+<text x="812" y="509" font-size="12" font-weight="normal" text-anchor="start" fill="#666666">wires goes to ground</text>
+<rect x="590" y="586" width="210" height="130" rx="4" stroke="#1f5fa8" stroke-width="1.5" fill="#ffffff"/>
+<text x="600" y="603" font-size="14" font-weight="bold" text-anchor="start" fill="#1f5fa8">J5  LED</text>
+<text x="602" y="625" font-size="12" font-weight="bold" text-anchor="start" fill="#666666">1</text>
+<text x="620" y="625" font-size="13" font-weight="normal" text-anchor="start" fill="#222222">+5 V (anode)</text>
+<text x="602" y="645" font-size="12" font-weight="bold" text-anchor="start" fill="#666666">2</text>
+<text x="620" y="645" font-size="13" font-weight="normal" text-anchor="start" fill="#222222">Red</text>
+<text x="602" y="665" font-size="12" font-weight="bold" text-anchor="start" fill="#666666">3</text>
+<text x="620" y="665" font-size="13" font-weight="normal" text-anchor="start" fill="#222222">Green</text>
+<text x="602" y="685" font-size="12" font-weight="bold" text-anchor="start" fill="#666666">4</text>
+<text x="620" y="685" font-size="13" font-weight="normal" text-anchor="start" fill="#222222">Blue</text>
+<text x="602" y="705" font-size="12" font-weight="bold" text-anchor="start" fill="#666666">5</text>
+<text x="620" y="705" font-size="13" font-weight="normal" text-anchor="start" fill="#222222">(empty)</text>
+<text x="812" y="603" font-size="12" font-weight="normal" text-anchor="start" fill="#666666">Common-anode</text>
+<text x="812" y="618" font-size="12" font-weight="normal" text-anchor="start" fill="#666666">RGB LED, about</text>
+<text x="812" y="633" font-size="12" font-weight="normal" text-anchor="start" fill="#666666">9 mA a colour</text>
+<rect x="590" y="730" width="210" height="34" rx="4" stroke="#1f5fa8" stroke-width="1.5" fill="#ffffff"/>
+<text x="600" y="752" font-size="14" font-weight="bold" text-anchor="start" fill="#1f5fa8">u.FL  antenna socket</text>
+<text x="812" y="745" font-size="12" font-weight="normal" text-anchor="start" fill="#666666">Top edge of</text>
+<text x="812" y="760" font-size="12" font-weight="normal" text-anchor="start" fill="#666666">the board</text>
+<rect x="20" y="104.0" width="320" height="56" rx="6" stroke="#a8650a" stroke-width="1.5" fill="#fdf3e3"/>
+<text x="34" y="128" font-size="14" font-weight="bold" text-anchor="start" fill="#222222">Line cord</text>
+<text x="34" y="147" font-size="12" font-weight="normal" text-anchor="start" fill="#666666">USB-C lead spliced on at the wall end</text>
+<line x1="340" y1="127.0" x2="590" y2="144" stroke="#c62828" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<line x1="340" y1="137.0" x2="590" y2="164" stroke="#222222" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<rect x="20" y="172.0" width="320" height="56" rx="6" stroke="#a8650a" stroke-width="1.5" fill="#fdf3e3"/>
+<text x="34" y="196" font-size="14" font-weight="bold" text-anchor="start" fill="#222222">Hook switch</text>
+<text x="34" y="215" font-size="12" font-weight="normal" text-anchor="start" fill="#666666">a pair closed when the handset is lifted</text>
+<line x1="340" y1="200.0" x2="590" y2="228" stroke="#222222" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<rect x="20" y="240.0" width="320" height="56" rx="6" stroke="#a8650a" stroke-width="1.5" fill="#fdf3e3"/>
+<text x="34" y="264" font-size="14" font-weight="bold" text-anchor="start" fill="#222222">Dial: pulse contacts</text>
+<text x="34" y="283" font-size="12" font-weight="normal" text-anchor="start" fill="#666666">open once for each pulse</text>
+<line x1="340" y1="268.0" x2="590" y2="248" stroke="#222222" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<rect x="20" y="308.0" width="320" height="56" rx="6" stroke="#a8650a" stroke-width="1.5" fill="#fdf3e3"/>
+<text x="34" y="332" font-size="14" font-weight="bold" text-anchor="start" fill="#222222">Dial: off-normal contacts</text>
+<text x="34" y="351" font-size="12" font-weight="normal" text-anchor="start" fill="#666666">change while the dial is off rest</text>
+<line x1="340" y1="336.0" x2="590" y2="268" stroke="#222222" stroke-width="1.6" fill="none" stroke-dasharray="6,5" stroke-linecap="round"/>
+<rect x="20" y="376.0" width="320" height="56" rx="6" stroke="#a8650a" stroke-width="1.5" fill="#fdf3e3"/>
+<text x="34" y="400" font-size="14" font-weight="bold" text-anchor="start" fill="#222222">Spare button</text>
+<text x="34" y="419" font-size="12" font-weight="normal" text-anchor="start" fill="#666666">a recall or earth key, if fitted</text>
+<line x1="340" y1="404.0" x2="590" y2="288" stroke="#222222" stroke-width="1.6" fill="none" stroke-dasharray="6,5" stroke-linecap="round"/>
+<rect x="20" y="444.0" width="320" height="56" rx="6" stroke="#a8650a" stroke-width="1.5" fill="#fdf3e3"/>
+<text x="34" y="468" font-size="14" font-weight="bold" text-anchor="start" fill="#222222">Bell coil(s)</text>
+<text x="34" y="487" font-size="12" font-weight="normal" text-anchor="start" fill="#666666">the bell's two outer wires</text>
+<line x1="340" y1="467.0" x2="590" y2="392" stroke="#222222" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<line x1="340" y1="477.0" x2="590" y2="432" stroke="#222222" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<rect x="20" y="512.0" width="320" height="56" rx="6" stroke="#a8650a" stroke-width="1.5" fill="#fdf3e3"/>
+<text x="34" y="536" font-size="14" font-weight="bold" text-anchor="start" fill="#222222">Microphone (new electret)</text>
+<text x="34" y="555" font-size="12" font-weight="normal" text-anchor="start" fill="#666666">− is the pad joined to its metal case</text>
+<line x1="340" y1="535.0" x2="590" y2="496" stroke="#222222" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<line x1="340" y1="545.0" x2="590" y2="516" stroke="#222222" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<rect x="20" y="580.0" width="320" height="56" rx="6" stroke="#a8650a" stroke-width="1.5" fill="#fdf3e3"/>
+<text x="34" y="604" font-size="14" font-weight="bold" text-anchor="start" fill="#222222">Earpiece</text>
+<text x="34" y="623" font-size="12" font-weight="normal" text-anchor="start" fill="#666666">its own pair in the handset cord</text>
+<line x1="340" y1="603.0" x2="590" y2="536" stroke="#222222" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<line x1="340" y1="613.0" x2="590" y2="556" stroke="#222222" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<rect x="20" y="648.0" width="320" height="56" rx="6" stroke="#a8650a" stroke-width="1.5" fill="#fdf3e3"/>
+<text x="34" y="672" font-size="14" font-weight="bold" text-anchor="start" fill="#222222">RGB LED (common anode)</text>
+<text x="34" y="691" font-size="12" font-weight="normal" text-anchor="start" fill="#666666">the longest leg is the anode</text>
+<line x1="340" y1="661.0" x2="590" y2="620" stroke="#222222" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<line x1="340" y1="671.0" x2="590" y2="640" stroke="#c62828" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<line x1="340" y1="681.0" x2="590" y2="660" stroke="#2e7d32" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<line x1="340" y1="691.0" x2="590" y2="680" stroke="#1565c0" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<rect x="20" y="716.0" width="320" height="56" rx="6" stroke="#a8650a" stroke-width="1.5" fill="#fdf3e3"/>
+<text x="34" y="740" font-size="14" font-weight="bold" text-anchor="start" fill="#222222">Wi-Fi antenna</text>
+<text x="34" y="759" font-size="12" font-weight="normal" text-anchor="start" fill="#666666">stick-on inside, or outside a metal case</text>
+<line x1="340" y1="744.0" x2="590" y2="747" stroke="#222222" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+<text x="20" y="800" font-size="12" font-weight="normal" text-anchor="start" fill="#666666">Each switch (hook, dial contacts, spare button) goes between its own J6 pin and GND (J6 pin 5 or 6). Where two contacts share a wire, put that wire on GND.</text>
+<text x="20" y="818" font-size="12" font-weight="normal" text-anchor="start" fill="#666666">Hook: the firmware reads a closed contact as "handset lifted". The plugs are all different sizes, so none fits another's socket.</text>
+<text x="20" y="836" font-size="12" font-weight="normal" text-anchor="start" fill="#666666">J2, the USB-C socket on the board itself, is for flashing and bench power. In the finished phone, power comes in on J1.</text>
+</svg>

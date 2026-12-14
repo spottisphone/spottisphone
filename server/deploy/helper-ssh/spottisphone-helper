@@ -1,0 +1,27 @@
+#!/bin/bash
+# The forced command for a helper's SSH key: lets them look after the Spottisphone relay and nothing else.
+# Install as /usr/local/bin/spottisphone-helper (root:root 755). The helper's authorized_keys line is
+#   restrict,command="/usr/local/bin/spottisphone-helper" ssh-ed25519 AAAA... name
+# so whatever they type after `ssh helper@server` arrives here as SSH_ORIGINAL_COMMAND: no shell, no files,
+# no port forwarding. Each allowed command runs /usr/local/sbin/spottisphone-admin through sudo, which checks
+# its arguments again. See docs/debugging.md.
+set -u
+read -r -a args <<< "${SSH_ORIGINAL_COMMAND:-help}"
+cmd=${args[0]:-help}
+case "$cmd" in
+  status|logs|since|restart|config|version)
+    exec sudo -n /usr/local/sbin/spottisphone-admin "${args[@]}" ;;
+  help|-h|--help)
+    cat <<'TXT'
+Spottisphone relay: what you can do here (ssh <you>@<server> COMMAND)
+  status                 is the relay running, since when, memory, restarts, disk space for its data
+  logs [LINES] [WORD]    the relay's log, newest last (200 lines unless you say; WORD keeps only lines with it, e.g. p04)
+  since WHEN [WORD]      the log since a time, e.g. since 2026-12-09, since 2026-12-09T18:00, since -2h
+  restart                restart the relay (phones retry for themselves; it also frees every held phone)
+  config                 the relay's settings and phones, with keys and passwords hidden
+  version                which program is running (its SHA-256, to compare with the repository) and its Node
+The debug view (web) has each phone's recent requests, holds and outages: https://<relay>/debug
+TXT
+    ;;
+  *) echo "Not allowed: $cmd (try: help)" >&2; exit 2 ;;
+esac

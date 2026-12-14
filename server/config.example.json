@@ -1,0 +1,13 @@
+{
+  "port": 8790,
+  "host": "127.0.0.1",
+  "dataDir": "data",
+  "timeZone": "Europe/London",
+  "adminPassword": "<the status page's password (user admin): every message's audio>",
+  "debugUsers": { "helper": "<a password for the debug view: no audio>" },
+  "settings": { "poll": 30, "retention_days": 30, "quiet_start": 22, "quiet_end": 7 },
+  "phones": [
+    { "id": "p01", "name": "Household A", "key": "<64 hex characters: node tools/add-phone.mjs makes them>" },
+    { "id": "p02", "name": "Household B", "key": "<64 hex characters>" }
+  ]
+}

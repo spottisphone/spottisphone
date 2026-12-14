@@ -1,0 +1,24 @@
+.DS_Store
+__pycache__/
+
+# Firmware: your own settings (start from config.example.h) and build output
+firmware/spottisphone/config.h
+firmware/**/build/
+*.bin
+*.elf
+
+# Relay: the config holds every phone's key and the status-page passwords; data/ holds the voices
+server/config.json
+server/config.*.json
+!server/config.example.json
+server/data/
+
+# Board build scratch
+hardware/board/kicad/out/
+hardware/board/kicad/run*/
+*-backups/
+*.kicad_prl
+fp-info-cache
+
+# Spoken prompts you make with tools/make_prompts.py (yours, not shared)
+firmware/spottisphone/prompts/

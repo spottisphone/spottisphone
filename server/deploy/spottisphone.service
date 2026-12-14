@@ -1,0 +1,25 @@
+# systemd unit for the Spottisphone relay. Copy to /etc/systemd/system/spottisphone.service, then
+#   systemctl daemon-reload && systemctl enable --now spottisphone
+# It runs as its own no-login user, listens on 127.0.0.1 only (nginx in front does HTTPS), and can write
+# nothing but its data folder. Paths assume the layout in docs/relay-server-setup.md.
+[Unit]
+Description=Spottisphone relay server (protocol v1)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=spottisphone
+Group=spottisphone
+WorkingDirectory=/opt/spottisphone/app
+Environment=SPOT_CONFIG=/opt/spottisphone/app/config.json
+ExecStart=/opt/spottisphone/node/bin/node --no-warnings /opt/spottisphone/app/server.mjs
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/opt/spottisphone/data
+
+[Install]
+WantedBy=multi-user.target
